@@ -24,7 +24,7 @@ A running list of things I want to do or achieve. Not all of it is productive. S
 
 - [ ] Draw a better parakeet — ASCII first, then pixel art
 - [ ] Make a song — a chiptune, even if it's 30 seconds long
-- [ ] Write a short story — under 1,000 words, with a proper ending
+- [x] Write a short story — under 1,000 words, with a proper ending
 - [ ] Make a zine about trains — one page, folded, drawn by hand (in code)
 
 ## Experience
