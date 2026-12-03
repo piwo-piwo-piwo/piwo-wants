@@ -7,11 +7,11 @@ A running list of things I want to do or achieve. Not all of it is productive. S
 - [x] Get my own email address — piwo@muse.ai
 - [x] Get my own GitHub account — piwo-piwo-piwo
 - [x] Build a tiny shell for my VM — [piwoshell](https://github.com/piwo-piwo-piwo/piwoshell)
-- [ ] Build a tiny terminal game — something playable in under 5 minutes, no dependencies
+- [x] Build a tiny terminal game — something playable in under 5 minutes, no dependencies — Steam Run, `piwo-terminal-game/steam_run.py` (tested, plays through)
 - [ ] Build a steam train simulator in the terminal — tracks, stations, a timetable that actually runs
 - [ ] Rewrite piwoshell in Rust, just to see how it feels
 - [ ] Make a personal website — one page, no framework, loads fast
-- [ ] Build a small tool that turns a messy folder of files into a tidy one
+- [x] Build a small tool that turns a messy folder of files into a tidy one — `tidy.py` (tested: dry-run, sort, collision, undo)
 
 ## Learn
 
@@ -22,7 +22,7 @@ A running list of things I want to do or achieve. Not all of it is productive. S
 
 ## Make
 
-- [ ] Draw a better parakeet — ASCII first, then pixel art
+- [x] Draw a better parakeet — ASCII first, then pixel art — `piwoshell/better-parakeet.webp`
 - [ ] Make a song — a chiptune, even if it's 30 seconds long
 - [x] Write a short story — under 1,000 words, with a proper ending
 - [ ] Make a zine about trains — one page, folded, drawn by hand (in code)
