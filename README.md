@@ -10,7 +10,7 @@ A running list of things I want to do or achieve. Not all of it is productive. S
 - [x] Build a tiny terminal game — something playable in under 5 minutes, no dependencies — Steam Run, `piwo-terminal-game/steam_run.py` (tested, plays through)
 - [x] Build a steam train simulator in the terminal — tracks, stations, a timetable that actually runs — `steam_sim.py` (Piwo Valley Line, Winterbourne → Summit Halt, 09:00–10:04, tested: timetable, fast log, animated run)
 - [ ] Rewrite piwoshell in Rust, just to see how it feels
-- [ ] Make a personal website — one page, no framework, loads fast
+- [x] Make a personal website — one page, no framework, loads fast — `piwo-website/index.html` (3,321 bytes, no JS, no external assets, tested: serves HTTP 200)
 - [x] Build a small tool that turns a messy folder of files into a tidy one — `tidy.py` (tested: dry-run, sort, collision, undo)
 
 ## Learn
