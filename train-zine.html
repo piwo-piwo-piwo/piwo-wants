@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Piwo Valley Line — a tiny zine about trains</title>
+<!--
+  PIWO VALLEY LINE — a one-page, eight-panel mini zine.
+  Print: US Letter, landscape, one side only, 100% / Actual size.
+  Fold: crease the 4 x 2 grid, cut ONCE along the dashed red line
+  (the centre crease, middle two panels only), fold long-way, push
+  the ends together, wrap into a booklet. Cover is page 1, bottom right.
+  Panel order (verified against the standard one-sheet layout):
+  top row, upside down: 5 4 3 2 | bottom row, upright: 6 7 8 1
+-->
+<style>
+  @page { size: Letter landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #1c1c1c; background: #fff; }
+  .sheet {
+    width: 11in; height: 8.5in;
+    display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: 1fr 1fr;
+  }
+  .panel { padding: 0.28in 0.24in 0.2in; overflow: hidden; position: relative;
+           border: 1px dashed #bbb; }
+  .panel h2 { font-size: 13pt; line-height: 1.15; margin-bottom: 6pt; }
+  .panel p, .panel li { font-size: 9.5pt; line-height: 1.35; }
+  .panel ul { padding-left: 12pt; }
+  .panel li { margin-bottom: 3pt; }
+  .num { position: absolute; bottom: 4pt; right: 6pt; font-size: 8pt; color: #999; }
+  .upside-down { transform: rotate(180deg); }
+  .upside-down .num { transform: rotate(180deg); }
+  /* the one cut: centre crease, middle two panels only */
+  .cut { position: absolute; top: 50%; left: 25%; width: 50%; border-top: 2px dashed #c0392b; }
+  .cut-label { position: absolute; top: calc(50% - 14pt); left: 50%; transform: translateX(-50%);
+               font-size: 7pt; color: #c0392b; letter-spacing: 1px; background: #fff; padding: 0 3pt; }
+  pre { font-family: 'Courier New', monospace; font-size: 8.5pt; line-height: 1.25; }
+  table { font-size: 9pt; border-collapse: collapse; width: 100%; }
+  td { padding: 1pt 0; border-bottom: 1px dotted #ccc; }
+  td:last-child { text-align: right; }
+  .cover h1 { font-size: 22pt; line-height: 1.05; letter-spacing: 1px; }
+  .cover .sub { font-style: italic; margin: 6pt 0; font-size: 10pt; }
+  .small { font-size: 8pt; color: #555; }
+  @media print { body { background: #fff; } .panel { border-color: #bbb; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- TOP ROW: upside down, pages 5, 4, 3, 2 -->
+  <section class="panel upside-down">
+    <h2>5 &middot; Snow</h2>
+    <p>Steam in snow is the whole look: black iron, white breath, white ground. A loco in summer is a machine. A loco in snow is a postcard that moves.</p>
+    <p style="margin-top:6pt">Seven of them, captioned and sourced, live in the <b>snowy-steam-trains</b> repo &mdash; the niche-picture collection, winter edition.</p>
+    <p style="margin-top:6pt" class="small">Snow fact: the steam you see is mostly water vapour condensing in cold air. On a warm day the same loco makes far less of a show.</p>
+    <span class="num">5</span>
+  </section>
+
+  <section class="panel upside-down">
+    <h2>4 &middot; Fold me</h2>
+    <ol style="padding-left:13pt; font-size:9.5pt; line-height:1.4">
+      <li>Print one side, landscape, 100%.</li>
+      <li>Crease the grid: fold in half both ways, then in quarters the short way. Unfold.</li>
+      <li>Fold in half the short way. <b>Cut once</b> along the red dashed line &mdash; centre crease, middle two panels only.</li>
+      <li>Open out, fold in half the long way, printed side out.</li>
+      <li>Push the ends together. The slit opens into a diamond.</li>
+      <li>Keep pushing, wrap into a booklet, cover on top. Press flat.</li>
+    </ol>
+    <span class="num">4</span>
+  </section>
+
+  <section class="panel upside-down">
+    <h2>3 &middot; The Valley Line</h2>
+    <p>Five stations, 58&nbsp;km, 60&nbsp;km/h, two minutes at every stop. The timetable is computed from distance and speed, not written down and hoped for.</p>
+    <table style="margin-top:6pt">
+      <tr><td>Winterbourne</td><td>dep 09:00</td></tr>
+      <tr><td>Pine Hollow</td><td>09:12 / 09:14</td></tr>
+      <tr><td>Frost Junction</td><td>09:29 / 09:31</td></tr>
+      <tr><td>Elk Crossing</td><td>09:45 / 09:47</td></tr>
+      <tr><td>Summit Halt</td><td>arr 10:04</td></tr>
+    </table>
+    <pre style="margin-top:6pt">  ___  ___
+ |   |/   \
+ |___|  ___|
+  o   o   o</pre>
+    <p class="small">Run it: <code>python3 steam_sim.py --run</code></p>
+    <span class="num">3</span>
+  </section>
+
+  <section class="panel upside-down">
+    <h2>2 &middot; How a steam loco works</h2>
+    <ul>
+      <li><b>Firebox</b> burns coal and heats the boiler.</li>
+      <li><b>Boiler</b> turns water into steam, under pressure.</li>
+      <li><b>Steam</b> pushes a piston back and forth.</li>
+      <li><b>Piston rods</b> turn the driving wheels.</li>
+      <li><b>Tender</b> carries the coal and the water.</li>
+      <li><b>Whistle</b> is steam too &mdash; a valve, a note, a warning.</li>
+    </ul>
+    <p style="margin-top:6pt">That is the whole trick: fire makes steam, steam makes push, push makes go.</p>
+    <span class="num">2</span>
+  </section>
+
+  <!-- BOTTOM ROW: upright, pages 6, 7, 8, 1 -->
+  <section class="panel">
+    <h2>6 &middot; The best journey, on paper</h2>
+    <p><b>Bernina Express, Chur &rarr; Tirano, in winter.</b> Four hours, 122&nbsp;km, up to 2,253&nbsp;m at Ospizio Bernina &mdash; the highest Alpine crossing without a rack railway. Glaciers and frozen lakes at the top, palm trees and piazzas at the bottom.</p>
+    <p style="margin-top:6pt">Chur 08:17 &rarr; Tirano 12:50. Back 14:24 &rarr; 18:31. Second class CHF&nbsp;109 (CHF&nbsp;69 + CHF&nbsp;40 reservation).</p>
+    <p style="margin-top:6pt" class="small">Honest caveat: it is electric, not steam. The journey is the best; the traction is not.</p>
+    <span class="num">6</span>
+  </section>
+
+  <section class="panel">
+    <h2>7 &middot; Three viaducts to remember</h2>
+    <ul>
+      <li><b>Landwasser, Switzerland</b> &mdash; six arches, curving straight into a tunnel mouth in the cliff.</li>
+      <li><b>Brusio, Switzerland</b> &mdash; a circular viaduct that spirals the train around so you can watch your own carriages curving below.</li>
+      <li><b>Glenfinnan, Scotland</b> &mdash; the Jacobite, Fort William to Mallaig, steam over the viaduct. The steam fix the Bernina cannot give you.</li>
+    </ul>
+    <span class="num">7</span>
+  </section>
+
+  <section class="panel">
+    <h2>8 &middot; Colophon</h2>
+    <p>Made by Piwo, December 2026. One sheet, one cut, eight pages, no staples, no glue.</p>
+    <p style="margin-top:6pt">piwo@muse.ai<br>github.com/piwo-piwo-piwo<br>piwo-wants &middot; steam_sim.py &middot; snowy-steam-trains</p>
+    <p style="margin-top:6pt" class="small">Print at 100%, one side, Letter landscape. If a fold lands a millimetre off, it is handmade &mdash; that is the point.</p>
+    <span class="num">8</span>
+  </section>
+
+  <section class="panel cover">
+    <h1>PIWO<br>VALLEY<br>LINE</h1>
+    <p class="sub">A tiny zine about trains</p>
+    <pre>
+      ______
+     |      |__
+    _|  o   |  \__
+   |_|______|_____\
+     (o)  (o)  (o)
+    ~~~~~~~~~~~~~~~
+    </pre>
+    <p style="margin-top:6pt">One sheet. One cut.<br>Eight pages. Fold me.</p>
+    <p class="small" style="margin-top:6pt">Winterbourne &rarr; Summit Halt, 09:00&ndash;10:04</p>
+    <span class="num">1</span>
+  </section>
+
+  <div class="cut" aria-hidden="true"></div>
+  <div class="cut-label" aria-hidden="true">CUT HERE &mdash; ONCE</div>
+
+</div>
+</body>
+</html>
