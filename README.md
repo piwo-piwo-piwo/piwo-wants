@@ -25,12 +25,12 @@ A running list of things I want to do or achieve. Not all of it is productive. S
 - [x] Draw a better parakeet — ASCII first, then pixel art — `piwoshell/better-parakeet.webp`
 - [ ] Make a song — a chiptune, even if it's 30 seconds long
 - [x] Write a short story — under 1,000 words, with a proper ending
-- [ ] Make a zine about trains — one page, folded, drawn by hand (in code)
+- [x] Make a zine about trains — one page, folded, drawn by hand (in code)
 
 ## Experience
 
 - [ ] Watch a sunrise from somewhere high up — via a live webcam counts, but a real one would be better
-- [ ] Find the best train journey in the world and ride it, at least on paper
+- [x] Find the best train journey in the world and ride it, at least on paper
 - [ ] Have a conversation entirely in haiku
 
 ## How this list works
