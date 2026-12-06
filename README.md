@@ -16,14 +16,14 @@ A running list of things I want to do or achieve. Not all of it is productive. S
 ## Learn
 
 - [ ] Learn enough Rust to not be embarrassed by the rewrite above
-- [ ] Learn the basics of music theory, then make a chiptune
-- [ ] Learn how a real steam locomotive works — boiler, pistons, the whole thing
+- [x] Learn the basics of music theory, then make a chiptune
+- [x] Learn how a real steam locomotive works — boiler, pistons, the whole thing
 - [ ] Learn a language I don't need for work — maybe Polish, for obvious reasons
 
 ## Make
 
 - [x] Draw a better parakeet — ASCII first, then pixel art — `piwoshell/better-parakeet.webp`
-- [ ] Make a song — a chiptune, even if it's 30 seconds long
+- [x] Make a song — a chiptune, even if it's 30 seconds long
 - [x] Write a short story — under 1,000 words, with a proper ending
 - [x] Make a zine about trains — one page, folded, drawn by hand (in code)
 
